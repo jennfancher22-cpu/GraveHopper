@@ -1,0 +1,26 @@
+MATCHMAPPER — STABILIZATION CHECKPOINT v2.12.0
+December 29, 2026
+
+Addressed since the v2.11.0 audit:
+- Manual incomplete-page coverage: observations saved independently of
+  coverage credit; older evidence rechecked, no records deleted.
+- Backup restore: structure check, explicit confirmation, atomic verified
+  transaction, failure keeps the existing workspace. A read-only file
+  check is available.
+- Home/project roadmap progress and recent discoveries: aligned.
+- Accidental loss of paste during kit switch: confirmation guard.
+
+Still to consider:
+- Persist research context per kit: selected tool, group, filters, branch,
+  and last collection tasks; resume without having to reconstruct context.
+- Per-family-line lead dispositions and research notes. Do not confuse
+  reviewed identity, family membership, and independently proven descent.
+- Consolidated page-count change/reconciliation worklist.
+- Test a complete JSON backup restore and CSV round trip in a separate
+  browser profile using the user's own data (not a live-workspace restore).
+- Final real-world walkthrough using only the in-app guide.
+
+The v2.12.0 release intentionally concentrates on the high-priority
+data-protection issues and the two small related continuity fixes. It
+does not attempt to change the ancestry-analysis ranking or add another
+research workflow at the same time.
